@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Results summary component</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+
+  <!-- Your Result
+  76
+  of 100
+
+  Great
+  You scored higher than 65% of the people who have taken these tests.
+  
+  Summary
+
+  Reaction
+  80 / 100
+
+  Memory
+  92 / 100
+
+  Verbal
+  61 / 100
+
+  Visual
+  72 / 100
+
+  Continue -->
+  
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Alex Tedoradze</a>.
+  </div>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 920px;
+      background-color: #f0f3fa;
+    }
+
+    .card {
+      display: flex;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+      width: 700px;
+      max-width: 90%;
+    }
+
+    .result {
+      flex: 1;
+      background: linear-gradient(135deg, #4e21ca, #6c4ff3);
+      color: #fff;
+      padding: 50px 30px;
+      text-align: center;
+    }
+
+    .result h1 {
+      font-size: 60px;
+      margin-bottom: 10px;
+    }
+
+    .result p {
+      font-size: 18px;
+      margin-top: 10px;
+      opacity: 0.8;
+    }
+
+    .summary {
+      flex: 1;
+      background-color: #fff;
+      padding: 40px 30px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .summary h2 {
+
+Collapse
+
+
+
+
+
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Results summary component</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align:center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+
+  <!-- Your Result
+  76
+  of 100
+
+  Great
+  You scored higher than 65% of the people who have taken these tests.
+  
+  Summary
+
+  Reaction
+  80 / 100
+
+  Memory
+  92 / 100
+
+  Verbal
+  61 / 100
+
+  Visual
+  72 / 100
+
+  Continue -->
+  
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Alex Tedoradze</a>.
+  </div>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 920px;
+      background-color: #f0f3fa;
+    }
+
+    .card {
+      display: flex;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+      width: 700px;
+      max-width: 90%;
+    }
+
+    .result {
+      flex: 1;
+      background: linear-gradient(135deg, #4e21ca, #6c4ff3);
+      color: #fff;
+      padding: 50px 30px;
+      text-align: center;
+    }
+
+    .result h1 {
+      font-size: 60px;
+      margin-bottom: 10px;
+    }
+
+    .result p {
+      font-size: 18px;
+      margin-top: 10px;
+      opacity: 0.8;
+    }
+
+    .summary {
+      flex: 1;
+      background-color: #fff;
+      padding: 40px 30px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .summary h2 {
+      font-size: 22px;
+      margin-bottom: 20px;
+    }
+
+    .summary .item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 15px;
+      font-size: 16px;
+    }
+
+    .summary .item span {
+      font-weight: 700;
+    }
+
+    .reaction { color: #ff5959; }
+    .memory { color: #ffb259; }
+    .verbal { color: #4acfac; }
+    .visual { color: #5571f0; }
+
+    .continue-btn {
+      margin-top: 30px;
+      padding: 15px;
+      text-align: center;
+      background-color: #303b5a;
+      color: #fff;
+      border-radius: 10px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .continue-btn:hover {
+      background-color: #1d2540;
+    }
+
+    @media (max-width: 700px) {
+      .card {
+        flex-direction: column;
+      }
+      .result, .summary {
+        padding: 30px 20px;
+      }
+    }
+    .attribution{
+      position: relative;
+     bottom: 440px; 
+     left: 400px;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="result">
+      <h2>Your Result</h2>
+      <h1>76</h1>
+      <p>Great</p>
+      <p>You scored higher than 65% of the people who have taken these tests.</p>
+    </div>
+    <div class="summary">
+      <h2>Summary</h2>
+      <div class="item reaction">
+        <span>Reaction</span>
+        <span>80 / 100</span>
+      </div>
+      <div class="item memory">
+        <span>Memory</span>
+        <span>92 / 100</span>
+      </div>
+      <div class="item verbal">
+        <span>Verbal</span>
+        <span>61 / 100</span>
+      </div>
+      <div class="item visual">
+        <span>Visual</span>
+        <span>73 / 100</span>
+      </div>
+      <a href="#" class="continue-btn">Continue</a>
+    </div>
+  </div>
+</body>
+</html>
+    <!-- <script src="js.js"></script> -->
+</body>
+</html>
