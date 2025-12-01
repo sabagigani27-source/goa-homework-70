@@ -1,0 +1,10 @@
+/* static არ შეგვილია ვამოძრაოთ ელემენტი (top,left,right,center) */
+/* relative შეგვილია ვამოძრაოთ ელემენტი (მარტო container-ში შეგვილია)  */
+/* absulute შეგვილია ვამოძრაოტ ელემენტი (მარტო body tag-ში შეგვილია) */
+.div1.div2.div3{
+    width: 100px;
+    height: 100px;
+    color: tomato;
+}
+
+

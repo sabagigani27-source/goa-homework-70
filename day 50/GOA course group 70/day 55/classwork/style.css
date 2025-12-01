@@ -1,0 +1,20 @@
+body{
+    background: white;
+    text-align: center;
+}
+.container{
+    display: grid;
+    grid-template-rows: repeat(12 100px);
+    grid-template-columns: repeat(12 100px);
+    gap: 10px;
+    justify-items: stretch;
+    background-color:red;
+    border: 10px;
+
+}
+.item{
+    background-color: yellow;
+    width: 100px;
+    height: 100px;
+    border-radius: 10px;
+}
