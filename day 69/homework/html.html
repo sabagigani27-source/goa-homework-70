@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="mainbox"></div>
+     <div class="idk">card 1</div>
+    <div class="idk">card 2</div>
+    <div class="idk">card 3</div> 
+
+    <span>hi</span>
+    <span>hi</span>
+    <span>hi</span>
+
+    <li>hi</li>
+    <li>hi</li>
+    <li>hi</li>
+    <li>hi</li>
+    <li>hi</li>
+
+    <img class="profilePic" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvRKwyl3sryz2aNNSwQbU5CaMj_MIKEoNEPA&s" alt="lebronnnn">
+    
+    <button id="submitbtn">submit your homework</button>
+    <script>
+        let mainbox=document.getElementById("mainbox")
+        mainbox.style.width="100px"
+        mainbox.style.height="100px"
+        mainbox.style.background="linear-gradient(to right,red,green)"
+        mainbox.style.borderRadius="10px"
+        mainbox.style.padding="10px"
+        mainbox.style.boxShadow="10px 5px 5px 10px black"
+        mainbox.style.transition="0.5s"
+        //2
+        let idk=document.getElementsByClassName("idk")
+        idk[0].style.height="100px"
+        idk[0].style.width="100px"
+        idk[0].style.padding="10px"
+        idk[0].style.margin="20px"
+        idk[0].style.borderRadius="10px"
+        idk[0].style.fontSize="20px"
+        idk[0].style.textAlign="center"
+        idk[0].style.color="red"
+        idk[0].style.border="2px red solid "
+        idk[0].style.boxShadow="5px 5px 5px 5px black"
+
+        idk[1].style.height="100px"
+        idk[1].style.width="100px"
+        idk[1].style.padding="10px"
+        idk[1].style.margin="20px"
+        idk[1].style.borderRadius="10px"
+        idk[1].style.fontSize="20px"
+        idk[1].style.textAlign="center"
+        idk[1].style.color="red"
+        idk[1].style.border="2px red solid "
+        idk[1].style.boxShadow="5px 5px 5px 5px black"
+
+        idk[2].style.height="100px"
+        idk[2].style.width="100px"
+        idk[2].style.padding="10px"
+        idk[2].style.margin="20px"
+        idk[2].style.borderRadius="10px"
+        idk[2].style.fontSize="20px"
+        idk[2].style.textAlign="center"
+        idk[2].style.color="red"
+        idk[2].style.border="2px red solid "
+        idk[2].style.boxShadow="5px 5px 5px 5px black"
+
+        let span=document.getElementsByTagName("span")
+        
+        span[0].style.fontSize="100px"
+        span[0].style.color="red"
+        span[0].style.fontWeight="bold"
+        span[0].style.letterSpacing="30px"
+
+        span[1].style.fontSize="100px"
+        span[1].style.color="red"
+        span[1].style.fontWeight="bold"
+        span[1].style.letterSpacing="30px"
+
+        span[2].style.fontSize="100px"
+        span[2].style.color="red"
+        span[2].style.fontWeight="bold"
+        span[2].style.letterSpacing="30px"
+
+        let li=document.getElementsByTagName("li")
+        li[0].style.color="red"
+        li[0].style.padding="10px"
+        li[0].style.marginBottom="5px"
+        li[0].style.backgroundColor="blue"
+        li[0].style.borderRadius="10px"
+        li[0].style.listStyleType="disc"
+        li[0].style.fontTransform="uppercase"
+
+        li[1].style.padding="10px"
+        li[1].style.marginBottom="5px"
+        li[1].style.backgroundColor="red"
+        li[1].style.borderRadius="10px"
+        li[1].style.listStyleType="disc"
+        li[1].style.fontTransform="uppercase"
+
+        li[2].style.padding="10px"
+        li[2].style.marginBottom="5px"
+        li[2].style.backgroundColor="green"
+        li[2].style.borderRadius="10px"
+        li[2].style.listStyleType="disc"
+        li[2].style.fontTransform="uppercase"
+
+        li[3].style.padding="10px"
+        li[3].style.marginBottom="5px"
+        li[3].style.backgroundColor="pink"
+        li[3].style.borderRadius="10px"
+        li[3].style.listStyleType="disc"
+        li[3].style.fontTransform="uppercase"
+         
+        li[4].style.color="green"
+        li[4].style.padding="10px"
+        li[4].style.marginBottom="5px"
+        li[4].style.backgroundColor="black"
+        li[4].style.borderRadius="10px"
+        li[4].style.listStyleType="disc"
+        li[4].style.fontTransform="uppercase"
+
+        let lebron=document.getElementsByClassName("profilePic")
+        lebron[0].style.width="150px"
+        lebron[0].style.height="auto"
+        lebron[0].style.border="3px solid black"
+        lebron[0].style.borderRadius="50%"
+        lebron[0].style.boxShadow="5px 5px 5px 5px black"
+
+        let btn=document.getElementById("submitbtn")
+        btn.style.background="red"
+        btn.style.color="white"
+        btn.style.padding="10px"
+        btn.style.fontSize="50px"
+        btn.style.border="nun"
+        btn.style.borderRadius="10px"
+        btn.style.cursor="pointer"
+        btn.style.boxShadow="5px 5px 5px 5px black"
+        //dom შემოკლებით არის document object modiling. html არის ხე და html ელემენტები არის მისი ტოტები
+    </script>
+</body>
+</html>
+<!-- 1.დაწერე JavaScript კოდი, რომელიც მუშაობს DOM-თან. შექმენი ერთი მთავარი div id-ს სახელით mainBox და წაართვი ის JavaScript-ში getElementById-ით. შეცვალე მისი სიგანე და სიმაღლე, დაამატე linear gradient ფონი, border-radius, padding, box-shadow და transition
+
+2.შექმენი სამი div ელემენტი კლასით feature-card და წამოიღე getElementsByClassName-ით. თითოეულს მიანიჭე სხვადასხვა ფონი, დაამატე padding, margin, border-radius, font-size, text-align, ფერი, border და box-shadow
+
+3.შექმენი რამდენიმე span ელემენტი და წამოიღე getElementsByTagName-ით. ყველას დანიშვნა ერთიანი font-size, ფერი, font-weight და letter-spacing
+
+4.შექმენი 5 li ელემენტი სიაში და JS-ში წამოიღე getElementsByTagName-ით. ყველა li-ს დაუმატე padding, margin-bottom, background-color, border-radius, list-style-type, text-transform. პირველი li-ს ტექსტის ფერი გახადე წითელი, ბოლოას მწვანე
+
+5.დაამატე სურათი კლასით profilePic და JS-ში წამოიღე. დაუმატე სიგანე, height auto, border, border-radius და box-shadow
+
+6.შექმენი ღილაკი id-ს სახელით submitBtn და JS-ში წამოიღე. დაუმატე background, ფერი, padding, font-size, border, border-radius, cursor და box-shadow
+7.ახსენი კომენტარებით რა არის DOM და ასევე ახსენი ხის მაგალითზე
+8.გადახედეთ ჩანაწერს.
+9.უყურეთ ამ ვიდეოს:
+https://www.youtube.com/watch?v=8hB-z8vRvi0&t=22s-->

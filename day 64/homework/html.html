@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+    
+        
+        #container{
+            width: 100px;
+            height: 100px;
+            background-color: #ffb758;
+            position: relative;
+            left: 100px;
+            top: 100px;
+           
+        }
+        .mother{
+            background-color: red;
+            width: 100px;
+            height: 100px;
+            position: relative;
+            padding: left 100px;
+            padding: top 100px;
+        }
+        .child{
+            background-color: blue;
+            width: 100px;
+            height: 100px;
+            position: absolute;
+            right: 1px;
+            bottom: 1px;
+            
+        }
+        .idk{
+            color: red;
+            width:100px;
+            height: 100px;
+            display: flex;
+            flex-grow: 1;
+        }
+        .wede{
+            color: green;
+            width: 100px;
+            height: 100px;
+            display:flex;
+            flex-grow: 2;
+        }
+        .no{
+            color: tomato;
+            width: 100px;
+            height:100px;
+            display: flex;
+            flex-grow: 3;
+        }
+        .ww{
+            color: blueviolet;
+            width: 100px;
+            height: 100px;
+            display:flex;
+            flex-shrink: 0;
+        }
+        .q{
+            color: black;
+            width: 100px;
+            height: 100px;
+            display: flex;
+            flex-shrink: 2;
+        }
+        .n0{
+            color: aquamarine;
+            width: 100px;
+            height: 100px;
+            display: flex;
+            flex-shrink: 3;
+        }
+        
+    </style>
+    <!-- 3 -->
+    <div id="container">
+        
+    </div>
+    <!-- 4 -->
+    <div class="mother">
+        <div class="child">
+
+        </div>
+    </div>
+    <!-- 5 -->
+    <div class="bigger">
+        <div class="idk">
+
+        </div>
+        <div class="wede">
+
+        </div>
+        <div class="no">
+
+        </div>
+    </div>
+    <!-- 6 -->
+       <div class="smaller">
+        <div class="ww">
+
+        </div>
+        <div class="q">
+
+        </div>
+        <div class="n0">
+
+        </div>
+    </div>
+</body>
+</html>

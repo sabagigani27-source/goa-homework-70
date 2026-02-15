@@ -1,0 +1,19 @@
+div{
+    width: 200px;
+    height: 200px;
+    background: blue
+}
+@media (max-width:600px){
+    div{
+        background: red;
+    }
+}
+h1{
+    font-size: 40px;
+    
+}
+@media (max-width:768px){
+    h1{
+        font-size: 24px;
+    }
+}

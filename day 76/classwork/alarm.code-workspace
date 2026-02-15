@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../../../alarm"
+		},
+		{
+			"path": "../.."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "GOA course group 70"
+	}
+}

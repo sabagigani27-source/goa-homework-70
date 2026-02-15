@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* 1 */
+        .ball{
+            position: relative;
+            color: white;
+            
+        }
+        .ball::before{
+            content: "●";
+            position: absolute;
+            color: black;
+
+        }
+        /* 2 */
+        .idk{
+            position: relative;
+            color: blanchedalmond;
+
+        }
+        .idk::after{
+            content: "new";
+            position: absolute; 
+            color: red;
+        }
+        .we{
+            position: relative;
+            color: red;
+        }
+        .we::before{
+            content: "";
+            border: underline;
+        }
+        
+    </style>
+</head>
+<body>
+    <!-- 1 -->
+    <div class="ball">hello</div>
+    <!-- 2 -->
+     <p class="idk">tax</p>
+     <!-- 3 -->
+      <button class="we">idk</button>
+
+</body>
+</html>

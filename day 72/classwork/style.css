@@ -1,0 +1,52 @@
+
+
+
+/* 1 */
+.idk{
+    width: 100px;
+     height: 100px;
+    background-color: red;
+    animation: blocx 1s;
+}
+@keyframes blocx {
+    0%{
+        opacity: 0;
+    }
+    10%{
+        opacity: 1;
+    }
+    0%{
+        translate: y(20px);
+    }   
+    50%{
+        translate: y(0px);
+    }
+/* 2 */
+}
+.dddd{
+    color: red;
+    transition: 0.3;
+}
+.dddd:hover{
+    scale: 1.1;
+}
+/* 3 */
+.idfghj{
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    border-radius: 10px;
+    animation: bounce ;
+    animation-iteration-count: infinite;
+}
+@keyframes bounce{
+    0%{
+        translate: y(0px);
+    }
+    50%{
+        translate: y(40px);
+    }
+     0%{
+        translate: y(0px);
+    }
+}
